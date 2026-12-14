@@ -89,3 +89,8 @@ missile-guidance/
 ## License
 
 MIT License
+
+## Simulation Results
+
+![3D Proportional Navigation Intercept & Closing Range](docs/plots/guidance_intercept_3d.png)
+
